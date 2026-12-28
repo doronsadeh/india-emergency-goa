@@ -1,0 +1,12 @@
+{
+  "name": "doronsadeh-india-emergency",
+  "owner": { "name": "Doron Sadeh" },
+  "metadata": { "description": "An unofficial emergency guide for tourists in India, with local contacts for Goa, as a Claude skill." },
+  "plugins": [
+    {
+      "name": "india-emergency-goa",
+      "source": "./",
+      "description": "Unofficial emergency guide for tourists in India, with local contacts for Goa. Not medical or legal advice. In an emergency call 112."
+    }
+  ]
+}
