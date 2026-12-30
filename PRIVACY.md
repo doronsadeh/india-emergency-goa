@@ -1,6 +1,6 @@
 # Privacy policy
 
-**India Emergency Guide**, a free plugin by Doron Sadeh. Last updated: 28 December 2026.
+**India Emergency Guide**, a free plugin by Doron Sadeh. Last updated: 30 December 2026.
 
 **In short:** the author does not receive, collect or store any of your data through this plugin.
 
@@ -14,7 +14,7 @@ To help, Claude may ask where you are, what happened and when, symptoms, age, pr
 
 If you or someone you know has been arrested, keep details of what was found or alleged for the lawyer.
 
-These details stay in your Claude conversation. The author cannot see them. Anthropic handles your conversations under the terms and privacy settings of your own Claude account: https://www.anthropic.com/legal/privacy
+These details stay in your Claude conversation. The author cannot see them. Anthropic handles your conversations under the terms and privacy settings of your own Claude account. See Anthropic's privacy policy.
 
 If you share details about someone else, such as a guest or friend, share only what is needed to help them, and ask them first if they are able to answer.
 
@@ -36,4 +36,4 @@ The plugin is not intended for users under 18.
 
 ## Changes and questions
 
-Changes to this policy appear on this page, and its history is public in the repository. For questions, open an issue without personal details: https://github.com/doronsadeh/india-emergency-goa/issues
+Changes to this policy appear on this page, and its history is public in the repository. For questions, open an issue in the plugin's GitHub repository, without personal details.

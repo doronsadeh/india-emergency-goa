@@ -1,17 +1,17 @@
 # Sources, conflicts and what to recheck
 
-All checked 28 Dec 2026. No number was test-called.
+All checked 28 to 30 Dec 2026. No number was test-called.
 
 ## Read directly [O]
 
 | What | Source |
 |---|---|
-| Police stations, control rooms, tourist unit, vigilance | Goa Police citizen portal, Phone page, modified 10 Dec 2026: https://citizen.goapolice.gov.in/web/guest/phone |
-| 112, 108, 101, 1098, 1091, WhatsApp, GMC | Government of Goa home page, updated 26 Dec 2026: https://www.goa.gov.in/ |
+| Police stations, control rooms, tourist unit, vigilance | Goa Police citizen portal, Phone page, modified 10 Dec 2026 |
+| 112, 108, 101, 1098, 1091, WhatsApp, GMC | Government of Goa home page, updated 26 Dec 2026 |
 | Health centres and district hospitals | Directorate of Health Services phone list, scan, May 2025, on socialwelfare.goa.gov.in |
-| 1364, tourism offices | Goa Tourism, Contact Us: https://goatourism.gov.in/contact-us/ |
+| 1364, tourism offices | Goa Tourism, Contact Us page |
 | North Goa district control room | Goa information department notice, 12 Feb 2026 |
-| Manipal emergency and ambulance | https://www.manipalhospitals.com/goa/mars/ |
+| Manipal emergency and ambulance | Manipal Hospitals Goa, ambulance service page |
 | Rabies: washing, categories | WHO rabies fact sheet, 17 Sept 2026 |
 | Rabies: vaccine days, RIG window, stitches | National Guidelines on Rabies Prophylaxis, India (2015 edition), on clinicalestablishments.mohfw.gov.in. A 2019 edition exists but was too large to read |
 | Snakebite | Health ministry and UNDP poster, on ncdc.mohfw.gov.in; NHS snake bites, July 2026 |
@@ -22,20 +22,18 @@ All checked 28 Dec 2026. No number was test-called.
 | Drugs, vapes, satellite phones, alcohol | UK travel advice for India, safety and security |
 | A death | UK India bereavement information, updated 23 Dec 2024 |
 | Embassies marked [O] | gov.uk; in.diplomatie.gouv.fr; india.highcommission.gov.au; travel.gc.ca; netherlandsworldwide.nl |
-
-| Canada's 24/7 line | https://travel.gc.ca/assistance/emergency-assistance, 3 Sept 2026 |
+| Canada's 24/7 line | Government of Canada travel site, emergency assistance page, 3 Sept 2026 |
 | Anaphylaxis, poisoning | NHS pages, 2023 and 2025 |
 | Karwar and Gokarna police | Uttara Kannada District Police officers' contact page, read 30 Dec 2026, undated |
 | Karwar hospital | uttarakannada.nic.in, updated 29 March 2025 |
 | Margao district hospital casualty, Canacona casualty, fire station, Victor | South Goa District Disaster Management Authority, Communication Plan 2024-25 |
 | Margao district hospital services | Annex on facilities, 2024, Goa Legislative Assembly papers |
 | GMC casualty and exchange | GMC Citizen's Charter, 2022, on goa.gov.in |
-| Victor Hospital emergency | https://victorhospital.com/contact-us.html, read 30 Dec 2026 |
+| Victor Hospital emergency | The hospital's own contact page, read 30 Dec 2026 |
 
 ## Search extracts or secondary [S]
 
 - **Canacona:** private clinics and hours from local directories; fire station landlines from Goa government lists of 2020 to 2026, seen as extracts.
-
 - **Abhayrab:** Australian health department (ATAGI) statement, Dec 2025 or Jan 2026, and US CDC notice on rabies in India, both as extracts; the maker disputes the scope.
 - **Hospitals, police and refusal after rape:** health ministry guidelines, 2014, through summaries. Some (Kerala's protocol, Nyaaya) say police must be told anyway.
 - **Drug penalties and bail; 15100:** Indian legal guides and legal aid authority extracts. No Goa ruling was read.
@@ -54,7 +52,7 @@ All checked 28 Dec 2026. No number was test-called.
 - **Margao district hospital:** 2727301 is given as casualty in the 2024-25 plan; the May 2025 health list still has 2705664 and 2705754. Try 2727301 first.
 - **GMC casualty:** 2495030 in its charter; an older directory adds 2458725.
 - **Stock of antivenom, rabies immunoglobulin and HIV PEP:** no source shows what is in stock tonight. A claim that people died because Canacona had no antivenom was checked on 30 Dec 2026 and no report was found; a widely reported death in May 2026 followed a bite near Mollem, with treatment delayed by poor signal and distance. A suspect batch of antivenom sent to the state was seized in early 2026, and officials said none was given to patients [S].
-- **Dhavalikar Hospital:** told it may have moved from Devabag to the highway at Nagorcem, with other numbers (2643147, 9326103339). Not confirmed; ask when calling.
+- **Dhavalikar Hospital:** told it may have moved from Devabag to the highway at Nagorcem. Not confirmed; ask when calling.
 - **GMC HIV clinic:** 2458708 and 2458709 were suggested; they are in the exchange's range but no source labels them so.
 - **Karwar Town police mobile:** 9480805230 on the page read; an extract showed 9480805245.
 - **Karwar hospital:** 08382-226731, 226650 and 1800-425-2535 also appear; not used.

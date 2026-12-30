@@ -8,6 +8,8 @@ A Claude skill that helps tourists, and the hosts and friends beside them, when 
 
 > **Warning: this is not medical or legal advice, and it is not an emergency service.** Answers are written by AI and can be wrong, incomplete or out of date. It cannot call anyone for you. The author and contributors take no responsibility for the correctness of the results, or for anything that happens because someone relied on them. You use this at your own risk.
 
+If you host or advise other people, have a person check each answer, letter or guest card before you pass it on, and tell them AI was used.
+
 **Last checked: 28 to 30 December 2026**, against published sources. The phone numbers were not test-called, and the notes have not been reviewed by a doctor or a lawyer. The notes say where each fact came from and where sources disagree. If your copy is more than three months old, look for an update.
 
 ## Try asking
@@ -35,7 +37,7 @@ The author receives none of your data. Read the full [Privacy policy](PRIVACY.md
 ## If something goes wrong
 
 - **The skill doesn't start:** mention "emergency" and "Goa" or "India" in your question, and check that the plugin is turned on.
-- **A number or fact is wrong or out of date, or you have a security concern:** open an issue at https://github.com/doronsadeh/india-emergency-goa/issues with a link to the official source. Issues are public and not watched around the clock: never use them to ask for help, or post personal or medical details there.
+- **A number or fact is wrong or out of date, or you have a security concern:** open an issue in this plugin's GitHub repository, naming the official source. Issues are public and not watched around the clock: never use them to ask for help, or post personal or medical details there.
 
 ## License
 

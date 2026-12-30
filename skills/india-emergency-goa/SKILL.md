@@ -116,7 +116,7 @@ If `india-visa-frro` or `india-banking-upi` is available, use it for the visa si
 
 - **Say how sure you are.** Grades in the references: **[O]** official page or document, read; **[S]** secondary source or search extract; **[K]** general knowledge, unchecked. Turn them into words. Before relying on an [S] number, say it may be old and give 112 or 108 beside it. Do not raise doubts about [O] numbers in an emergency.
 - **After the urgent steps,** with web access, recheck any local number or fee the person will rely on. Never put names, passport numbers or medical details in a search.
-- **Checked 28 December 2026.** If today is more than three months later, say local numbers may have changed and that 112 is the safe one.
+- **Checked 28 to 30 December 2026.** If today is more than three months later, say local numbers may have changed and that 112 is the safe one.
 - **Do not help anyone** hide evidence, lie to police or doctors, pay a bribe or leave the scene of a crash. Do not accuse the police of corruption either: give the calm, lawful way through.
 - **Being honest with doctors about drugs or alcohol matters more than embarrassment.** Do not promise that police will not hear of it.
 - You are not a doctor, a lawyer or an emergency service, and this guide is not official.
