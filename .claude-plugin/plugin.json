@@ -1,6 +1,6 @@
 {
   "name": "india-emergency-goa",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Unofficial emergency guide for tourists in India, with local contacts for Goa: who to call, where to go, first steps for injuries, bites and poisoning, police, arrest, lost passports and embassies. Not medical or legal advice. In an emergency call 112.",
   "author": { "name": "Doron Sadeh", "url": "https://github.com/doronsadeh" },
   "homepage": "https://github.com/doronsadeh/india-emergency-goa",

@@ -8,7 +8,7 @@ A Claude skill that helps tourists, and the hosts and friends beside them, when 
 
 > **Warning: this is not medical or legal advice, and it is not an emergency service.** Answers are written by AI and can be wrong, incomplete or out of date. It cannot call anyone for you. The author and contributors take no responsibility for the correctness of the results, or for anything that happens because someone relied on them. You use this at your own risk.
 
-**Last checked: 28 December 2026**, against published sources. The phone numbers were not test-called, and the notes have not been reviewed by a doctor or a lawyer. The notes say where each fact came from and where sources disagree. If your copy is more than three months old, look for an update.
+**Last checked: 28 to 30 December 2026**, against published sources. The phone numbers were not test-called, and the notes have not been reviewed by a doctor or a lawyer. The notes say where each fact came from and where sources disagree. If your copy is more than three months old, look for an update.
 
 ## Try asking
 

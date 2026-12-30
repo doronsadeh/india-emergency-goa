@@ -52,7 +52,7 @@ You cannot call anyone. Say so if they seem to think you have.
 - **Life-threatening or major injury:** 108, and let the crew choose. The main government hospital, for major trauma, is **Goa Medical College (GMC), Bambolim**: +91 832 245 8700.
 - **North:** North Goa District Hospital, Mapusa: +91 832 225 3244.
 - **South:** South Goa District Hospital (Hospicio), Margao: +91 832 270 5664.
-- **Far south (Palolem, Agonda):** Canacona Community Health Centre, casualty: +91 832 264 3339.
+- **Far south (Patnem, Palolem, Agonda):** nearest is Canacona Community Health Centre, casualty: +91 832 264 3339. Then Margao, then GMC near Panjim. Order and local numbers: `references/contacts-goa.md`, "Around Patnem and Palolem".
 - **Private, 24-hour emergency department:** Manipal Hospital, Dona Paula, Panaji: +91 88887 02222.
 
 **Already in a car, or no ambulance coming:** awake and stable, go to the large hospital that can treat the problem (GMC for major trauma or methanol); getting worse, hard to wake or struggling to breathe, go to the **nearest** hospital. Phone ahead. Suspected neck or back injury: do not move them unless they are in danger or not breathing.

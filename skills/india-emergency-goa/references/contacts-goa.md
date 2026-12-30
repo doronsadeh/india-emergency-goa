@@ -1,8 +1,49 @@
 # Goa contacts by place
 
-Checked 28 Dec 2026. Grades as in SKILL.md. From a foreign phone: +91 832 then the 7-digit landline, or +91 then the 10-digit mobile.
+Checked 28 to 30 Dec 2026. Grades as in SKILL.md. From a foreign phone: +91 832 then the 7-digit landline, or +91 then the 10-digit mobile.
 
 **In an emergency call 112 or 108, not a station.** These are for follow-up, or if 112 does not connect.
+
+## Around Patnem and Palolem
+
+For Patnem, Palolem, Colomb, Agonda, Rajbag, Talpona, Galgibaga, Polem and Cola. Big hospitals are far, so the order matters. Distances are straight lines; roads are longer, and slower at night and in the monsoon.
+
+| Step | Where | Distance | Number |
+|---|---|---|---|
+| 1. Nearest | Canacona Community Health Centre, Chaudi | about 2 km | casualty **2643339**, office 2643422 [O] |
+| 2. Large hospital | South Goa District Hospital, **Margao** | about 31 km | **2705664**, 2705754 [O] |
+| Private | Victor Hospital, Margao | about 31 km | 6728888 [S] |
+| 3. Most serious | **GMC**, Bambolim, near Panjim | about 55 km | **2458700** [O] |
+| Private | Manipal, Dona Paula, Panjim | further than GMC | +91 88887 02222 [O] |
+
+- **Life-threatening** (not breathing normally, heavy bleeding, unconscious, severe allergy): 108, and if it is slow, Canacona casualty by any vehicle to be stabilised, then on by ambulance. Do not drive past it to Margao.
+- **Serious but awake and stable:** phone Margao while leaving. Head injury, major trauma, stroke, heart attack: ask 108 or Canacona whether to go straight to GMC.
+- **Suspected methanol:** phone Margao and ask if they can treat it now, with dialysis. If not, or no answer, GMC. If the person gets worse on the way, stop at Margao.
+- **Bite that bled, needing immunoglobulin; HIV medicine:** phone Canacona, then Margao. Go where it is in stock, the same day.
+- **Snakebite:** phone Canacona while driving there and ask about antivenom; if none, continue to Margao by ambulance.
+- **Small private places in Canacona, listed as open 24 hours [S]:** Dhavalikar Hospital, Devabag, Palolem, 2643910; Canacona Clinical Centre, Char Rasta (no number found). For minor problems. What they can treat was not checked.
+
+| Other help | Number |
+|---|---|
+| Canacona police | 2633688 / 7875756047 [O] |
+| South Goa police control room, Margao | 2700142 / 7875756110 [O] |
+| Talpona coastal police | 2632357 / 7875756201 [O] |
+| Women and child protection unit, Margao | 2710767 / 7875756160 [O] |
+| Cuncolim police (road to Margao) | 2763234 / 7875756041 [O] |
+| Fire: call 101. Canacona station | 2633500, 2633311 [S] |
+| Fire: Margao station | 2714600, 2715825 [S] |
+
+### Over the border: Karwar, Karnataka (about 23 km south)
+
+A backup, mainly for people already south of Polem or if the road north is blocked. Another state: its own police, and 108 may be a different ambulance control room [K]. 112 works in both. Area code 08382, so from a foreign phone +91 8382.
+
+- Karwar Institute of Medical Sciences, government hospital, M G Road: 08382-223901 [O, March 2025]. No casualty number found.
+- Uttara Kannada police control room: 08382-223093, 08382-226550 / 9480805200 [O]
+- Karwar Town police: 08382-226333 / 9480805230 [O]
+- Chittakula police (Sadashivgad, north of the river): 08382-265733 / 9480805248 [O]
+- Gokarna police: 08386-256133 / 9480805251 [O]
+
+A crime in Goa can still be reported in Karnataka, and the other way round (police.md).
 
 ## By beach or town
 
@@ -25,7 +66,9 @@ Police numbers [O]: Goa Police directory, page modified 10 Dec 2026. Health numb
 | Colva, Benaulim, Betalbatim, Varca, Cavelossim, Mobor | Colva 2788396 / 7875756040 | Chinchinim PHC 2863237 | Margao |
 | Majorda, Utorda, Arossim, Cansaulim | Colva 2788396 / 7875756040; Verna 2782325 / 7875756051 | Cansaulim PHC 2754036 | Margao |
 | Margao | Margao 2705095 / 7875756039; Fatorda 2741000 / 7875756181 | Margao urban centre 2715004 | Margao |
-| Agonda, Palolem, Patnem, Galgibaga | Canacona 2633688 / 7875756047 | Canacona CHC 2643422, casualty 2643339 | Canacona first, then Margao |
+| Agonda, Palolem, Patnem, Galgibaga | Canacona 2633688 / 7875756047 | Canacona CHC 2643422, casualty 2643339 | Canacona first, then Margao, then GMC (see above) |
+| Cuncolim, Betul, Cabo de Rama | Cuncolim 2763234 / 7875756041 | Balli PHC 2670216 | Margao |
+| Quepem, Curchorem | Quepem 2662253 / 7875756044; Curchorem 2650568 / 7875756045 | Quepem PHC 2662636; Curchorem CHC 2650566 | Margao |
 | Ponda, spice farms | Ponda 2313101 / 7875756036 | Ponda PHC 2319006 | Ponda |
 | Dudhsagar, Mollem | Collem 2600233 / 7875756037 | Pillem Dharbandora PHC 2344221 | Ponda |
 
