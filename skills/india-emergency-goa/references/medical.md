@@ -30,7 +30,7 @@ India's health ministry poster, NHS. [O]
 - Calm, still, away from the snake. Take off shoes, rings, watch, tight clothes near the bite. Leave the wound alone. Keep the limb still. Carry them if possible.
 - On the left side while waiting, not flat on the back.
 - **No** tourniquet, cutting, sucking, ice, herbs, killing or catching the snake. A photo only from a safe distance. No aspirin or ibuprofen.
-- Go to a **hospital**, even with no pain or marks: some dangerous bites hurt little [K]. Ask 108 which hospital has antivenom; if no one knows, a district hospital or GMC. Note the time.
+- Go to a **hospital**, even with no pain or marks: some dangerous bites hurt little [K]. Ask 108 which hospital has antivenom; if no one knows, a district hospital or GMC. Phone ahead, but keep moving. Note the time.
 - National snakebite helpline 15400 [O], but only pilot states were reported and Goa was not among them [S]. Try 108 first.
 
 ### Jellyfish, stingray, sea urchin

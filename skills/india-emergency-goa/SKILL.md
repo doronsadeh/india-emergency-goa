@@ -49,9 +49,9 @@ You cannot call anyone. Say so if they seem to think you have.
 
 ## Where to go in Goa
 
-- **Life-threatening or major injury:** 108, and let the crew choose. The main government hospital, for major trauma, is **Goa Medical College (GMC), Bambolim**: +91 832 245 8700.
+- **Life-threatening or major injury:** 108, and let the crew choose. The main government hospital, for major trauma, is **Goa Medical College (GMC), Bambolim**: casualty +91 832 249 5030, exchange +91 832 245 8700.
 - **North:** North Goa District Hospital, Mapusa: +91 832 225 3244.
-- **South:** South Goa District Hospital (Hospicio), Margao: +91 832 270 5664.
+- **South:** South Goa District Hospital (Hospicio), Margao: casualty +91 832 272 7301, or 270 5664. Private, Victor Hospital, Margao, 24/7: +91 88888 84718.
 - **Far south (Patnem, Palolem, Agonda):** nearest is Canacona Community Health Centre, casualty: +91 832 264 3339. Then Margao, then GMC near Panjim. Order and local numbers: `references/contacts-goa.md`, "Around Patnem and Palolem".
 - **Private, 24-hour emergency department:** Manipal Hospital, Dona Paula, Panaji: +91 88887 02222.
 

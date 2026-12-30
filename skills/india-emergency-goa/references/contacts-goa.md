@@ -11,16 +11,19 @@ For Patnem, Palolem, Colomb, Agonda, Rajbag, Talpona, Galgibaga, Polem and Cola.
 | Step | Where | Distance | Number |
 |---|---|---|---|
 | 1. Nearest | Canacona Community Health Centre, Chaudi | about 2 km | casualty **2643339**, office 2643422 [O] |
-| 2. Large hospital | South Goa District Hospital, **Margao** | about 31 km | **2705664**, 2705754 [O] |
-| Private | Victor Hospital, Margao | about 31 km | 6728888 [S] |
-| 3. Most serious | **GMC**, Bambolim, near Panjim | about 55 km | **2458700** [O] |
+| 2. Large hospital | South Goa District Hospital, **Margao** | about 31 km | casualty **2727301**, office 2727300 [O, 2024-25 plan]; also 2705664, 2705754 [O] |
+| Private | Victor Hospital, Margao | about 31 km | 24/7 emergency and ambulance **+91 88888 84718** [O]; 6728888 |
+| 3. Most serious | **GMC**, Bambolim, near Panjim | about 55 km | casualty **2495030** [O, 2022 charter]; exchange 2458700 [O] |
 | Private | Manipal, Dona Paula, Panjim | further than GMC | +91 88887 02222 [O] |
 
 - **Life-threatening** (not breathing normally, heavy bleeding, unconscious, severe allergy): 108, and if it is slow, Canacona casualty by any vehicle to be stabilised, then on by ambulance. Do not drive past it to Margao.
 - **Serious but awake and stable:** phone Margao while leaving. Head injury, major trauma, stroke, heart attack: ask 108 or Canacona whether to go straight to GMC.
 - **Suspected methanol:** phone Margao and ask if they can treat it now, with dialysis. If not, or no answer, GMC. If the person gets worse on the way, stop at Margao.
-- **Bite that bled, needing immunoglobulin; HIV medicine:** phone Canacona, then Margao. Go where it is in stock, the same day.
-- **Snakebite:** phone Canacona while driving there and ask about antivenom; if none, continue to Margao by ambulance.
+- **Snakebite: do not wait for answers.** Go to Canacona at once: breathing can fail, and they can support it. **On the way, someone phones Canacona and Margao together:** "Snakebite coming. Do you have antivenom now?" None at Canacona: on to Margao by ambulance. The Chief Minister said in May 2026 that district hospitals and GMC had it, but could not say so for smaller centres [S].
+- **Bite that bled, needing immunoglobulin:** phone Canacona and Margao, go the same day where it is in stock.
+- **HIV medicine (PEP):** HIV treatment in Margao is listed at the **Old Hospicio building** [O], and testing centres keep daytime hours. So phone Margao casualty and ask **which building**, and whether casualty gives the first dose at night. No clear yes: GMC casualty, or Victor. Do not wait for morning if the 72 hours are running out.
+- **After sexual assault:** Margao casualty lists examination of survivors as a 24-hour service [O].
+- **Chest pain:** Margao lists ECG and clot-dissolving treatment, then transfer to GMC or Victor if needed [O].
 - **Small private places in Canacona, listed as open 24 hours [S]:** Dhavalikar Hospital, Devabag, Palolem, 2643910; Canacona Clinical Centre, Char Rasta (no number found). For minor problems. What they can treat was not checked.
 
 | Other help | Number |
@@ -30,7 +33,7 @@ For Patnem, Palolem, Colomb, Agonda, Rajbag, Talpona, Galgibaga, Polem and Cola.
 | Talpona coastal police | 2632357 / 7875756201 [O] |
 | Women and child protection unit, Margao | 2710767 / 7875756160 [O] |
 | Cuncolim police (road to Margao) | 2763234 / 7875756041 [O] |
-| Fire: call 101. Canacona station | 2633500, 2633311 [S] |
+| Fire: call 101. Canacona station | 2633311 [O], 2633500 [S], 7391047145 [S] |
 | Fire: Margao station | 2714600, 2715825 [S] |
 
 ### Over the border: Karwar, Karnataka (about 23 km south)
@@ -78,13 +81,13 @@ PHC = primary health centre, CHC = community health centre, UHC = urban health c
 
 | Hospital | Numbers | Notes |
 |---|---|---|
-| Goa Medical College, Bambolim | 2458700 to 2458708 [O: goa.gov.in, 26 Dec 2026] | Main government hospital and referral centre, major trauma |
+| Goa Medical College, Bambolim | Casualty 2495030 [O, 2022 charter]; exchange 2458700 to 2458715 [O] | Main government hospital and referral centre, major trauma |
 | North Goa District Hospital (Asilo), Mapusa | 2253244, 2262291, 2253387, 2262372 [O] | Closest large hospital to the northern beaches |
-| South Goa District Hospital (Hospicio), Margao | 2705664, 2705754 [O] | 24-hour casualty [S] |
+| South Goa District Hospital (Hospicio), Margao | Casualty 2727301, office 2727300 [O, 2024-25]; 2705664, 2705754, 2705167 [O] | 24-hour casualty [O] |
 | Sub-District Hospital, Ponda | 2312116, 2312115 [O] | |
 | Sub-District Hospital, Chicalim (Vasco) | 2541698 [O] | Near Dabolim airport |
 | Manipal Hospital, Dona Paula | +91 88887 02222 [O], 24/7 emergency and own ambulances | Private, Dr E Borges Road |
-| Victor Hospital, Margao | 6728888 [S], sources differ (older: 2728888) | Private, Malbhat, reported open 24 hours |
+| Victor Hospital, Margao | +91 88888 84718, 24/7 emergency and ambulance [O]; 6728888 [O] | Private, Malbhat |
 | Healthway Hospital, Old Goa | No emergency number verified: search its own site | Private, Kadamba Plateau |
 
 108 usually takes people to a government hospital [S]. For a private one, use that hospital's ambulance or a taxi.
